@@ -1,6 +1,8 @@
 package com.example.mobishop
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -27,5 +29,25 @@ class HomeActivity : AppCompatActivity() {
             }
             true
         }
+
+        val mobileBtn = findViewById<Button>(R.id.btnMobile)
+        val laptopBtn = findViewById<Button>(R.id.btnLaptop)
+        val tabletBtn = findViewById<Button>(R.id.btnTablet)
+
+        mobileBtn.setOnClickListener {
+            val intent = Intent(this, MobileActivity::class.java)
+            startActivity(intent)
+        }
+
+        laptopBtn.setOnClickListener {
+            val intent = Intent(this, LaptopActivity::class.java)
+            startActivity(intent)
+        }
+
+        tabletBtn.setOnClickListener {
+            val intent = Intent(this, TablateActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }

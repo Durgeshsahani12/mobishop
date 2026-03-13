@@ -9,7 +9,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MobiShopApp">
 
-        <!-- SIGN IN (FIRST SCREEN) -->
+        <!-- SIGN IN -->
         <activity
             android:name=".SigninActivity"
             android:exported="true">
@@ -20,29 +20,29 @@
         </activity>
 
         <!-- SIGN UP -->
-        <activity
-            android:name=".SignupActivity"
-            android:exported="false" />
+        <activity android:name=".SignupActivity"/>
 
         <!-- HOME -->
-        <activity
-            android:name=".HomeActivity"
-            android:exported="true" />
+        <activity android:name=".HomeActivity"/>
 
         <!-- PROFILE -->
-        <activity
-            android:name=".ProfileActivity"
-            android:exported="false" />
+        <activity android:name=".ProfileActivity"/>
 
         <!-- ITEM DETAIL -->
-        <activity
-            android:name=".ItemDetailActivity"
-            android:exported="true" />
-        <!-- CART -->
-        <activity
-            android:name=".CartActivity"
-            android:exported="true" />
+        <activity android:name=".ItemDetailActivity"/>
 
+        <!-- CART -->
+        <activity android:name=".CartActivity"/>
+
+        <!-- MOBILE -->
+        <activity android:name=".MobileActivity"/>
+
+        <!-- LAPTOP -->
+        <activity android:name=".LaptopActivity"/>
+
+        <!-- TABLET -->
+        <activity android:name=".TablateActivity"/>
 
     </application>
+
 </manifest>
